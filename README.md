@@ -40,6 +40,10 @@ This is not a factoring algorithm. The following questions dominate the cost:
 
 This repository presents a standalone mathematical mechanism and open research program. It contains no end-to-end break implementation.
 
+## Collaboration
+
+Agent-facing instructions are in `AGENTS.md`. The central machine-readable task map, benchmark pipeline, and cross-repository index are at [prime-factorization-experiment](https://github.com/Thpow/prime-factorization-experiment). Contributions should be exact, reproducible, and explicit about what is not proved.
+
 ## Keywords
 
 number theory, integer factorization, number field sieve, algebraic number theory, lattice methods, quadratic forms
